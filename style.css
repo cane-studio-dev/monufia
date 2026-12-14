@@ -446,3 +446,14 @@ html[dir=ltr] body{font-family:"Cairo","Segoe UI",system-ui,sans-serif}html[dir=
 .tqpcm{display:flex;justify-content:space-between;font-size:.82em}.tqpcg2{opacity:.65}
 .tqpdm{max-width:520px;max-height:90vh;overflow:auto;position:relative}.tqpdx{position:absolute;top:8px;inset-inline-end:8px;z-index:3;width:32px;height:32px;border-radius:50%;padding:0}
 .tqpdm .kp{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center;margin:10px 0}.tqpdm .kp b{display:block;font-size:1.1em}.tqpdm .kp small{opacity:.7}
+
+/* v4: جدول الحصص + سلوك التطبيق */
+html,body{overscroll-behavior-y:none}*{-webkit-tap-highlight-color:transparent}#ptr{display:none!important}
+button,a.btn,.tile,#tb a{-webkit-touch-callout:none}
+.tts{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px dashed rgba(128,128,128,.25)}.tts:last-child{border:0}
+.tts.lv{background:rgba(22,163,74,.08);border-radius:12px;padding:10px}
+.ttd{flex:0 0 78px;text-align:center;border-radius:12px;padding:8px 4px;background:linear-gradient(135deg,var(--p),var(--p2));color:#fff;display:flex;flex-direction:column;gap:2px}.ttd b{font-size:.95em}.ttd span{font-size:.85em}.ttd small{opacity:.85}
+.ttm{flex:1;min-width:0}.mut{opacity:.7;font-size:.85em}
+.ttz{margin-top:6px;gap:6px;flex-wrap:wrap}.ttz input{flex:1 1 200px}
+.ttn{border-inline-start:5px solid var(--p)}.ttn.lv{border-inline-start-color:#16a34a}.ttl{margin:6px 0}
+.ttx{margin-top:8px}.ttx summary{cursor:pointer;font-size:.88em;opacity:.85;padding:4px 0}.ttxb{display:grid;gap:8px;padding:8px;border-radius:12px;background:rgba(128,128,128,.08)}.ttxb .row{gap:6px;flex-wrap:wrap}.ttxb input,.ttxb select{flex:1 1 150px}
