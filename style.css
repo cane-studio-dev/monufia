@@ -457,3 +457,10 @@ button,a.btn,.tile,#tb a{-webkit-touch-callout:none}
 .ttz{margin-top:6px;gap:6px;flex-wrap:wrap}.ttz input{flex:1 1 200px}
 .ttn{border-inline-start:5px solid var(--p)}.ttn.lv{border-inline-start-color:#16a34a}.ttl{margin:6px 0}
 .ttx{margin-top:8px}.ttx summary{cursor:pointer;font-size:.88em;opacity:.85;padding:4px 0}.ttxb{display:grid;gap:8px;padding:8px;border-radius:12px;background:rgba(128,128,128,.08)}.ttxb .row{gap:6px;flex-wrap:wrap}.ttxb input,.ttxb select{flex:1 1 150px}
+
+/* v5: الاشتراكات */
+.sbar{height:9px;border-radius:9px;background:rgba(128,128,128,.2);overflow:hidden;margin:6px 0}.sbar i{display:block;height:100%;border-radius:9px}.sbar i.g{background:#16a34a}.sbar i.w{background:#f59e0b}.sbar i.x{background:#dc2626}
+.sc{border-inline-start:5px solid #16a34a}.sc.w{border-inline-start-color:#f59e0b}.sc.x{border-inline-start-color:#dc2626}
+.warn{color:#b45309}.pstep{padding:10px;border-radius:12px;background:rgba(128,128,128,.08);margin:8px 0}.pamt{font-size:1.8em;font-weight:800;margin:4px 0}
+.pol{position:relative;display:flex;justify-content:space-between;padding:8px 10px;border-radius:10px;margin:5px 0;background:rgba(128,128,128,.1);overflow:hidden}.pol span,.pol b{position:relative;z-index:1}.polb{position:absolute;inset:0 auto 0 0;background:rgba(124,58,237,.25);z-index:0}html[dir=rtl] .polb{inset:0 0 0 auto}
+.polo{display:block;width:100%;margin:5px 0;text-align:start}
